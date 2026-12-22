@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.13.22](https://github.com/cccteam/session/compare/v0.13.21...v0.13.22) (2026-12-21)
+
+
+### Code Upgrade
+
+* **deps:** Go 1.27.5; net/http GO-2026-7052 fixed ([#340](https://github.com/cccteam/session/issues/340)) ([d4c5c3e](https://github.com/cccteam/session/commit/d4c5c3e24716f6532d7bf276754ff29223100d4c))
+
 ## [0.13.21](https://github.com/cccteam/session/compare/v0.13.20...v0.13.21) (2026-11-17)
 
 
